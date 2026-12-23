@@ -1,0 +1,38 @@
+// Auto-generated dari peserta.json (tanpa BOM)
+window.CBT_FALLBACK_PESERTA = {
+  "institusi": "Universitas Negeri Gorontalo",
+  "fakultas": "Fakultas Matematika dan Ilmu Pengetahuan Alam",
+  "prodi": "Pendidikan Kimia",
+  "mataKuliah": "DAI601912 - Bahasa Inggris Terapan",
+  "kelas": "1/2/A & 1/2/B",
+  "tahunAkademik": "2026/2027 Ganjil",
+  "participants": [
+    { "no": 1, "nim": "04401426001", "nama": "FAZRIA NURTARI SAMUDA", "kelas": "A" },
+    { "no": 2, "nim": "04401426002", "nama": "MUSLIMAH DAUHI", "kelas": "A" },
+    { "no": 3, "nim": "04401426003", "nama": "WULANDARI LABANTU", "kelas": "A" },
+    { "no": 4, "nim": "04401426004", "nama": "FERLITA MOODUTO", "kelas": "A" },
+    { "no": 5, "nim": "04401426005", "nama": "NAYLA MANALI", "kelas": "A" },
+    { "no": 6, "nim": "04401426006", "nama": "FRI AULIYA BILONDATU", "kelas": "A" },
+    { "no": 7, "nim": "04401426007", "nama": "SITI MUTIA BIJATI", "kelas": "A" },
+    { "no": 8, "nim": "04401426008", "nama": "SRI ALNI A. MAHMUD", "kelas": "A" },
+    { "no": 9, "nim": "04401426009", "nama": "MIFTAHUL JANNAH HARUN", "kelas": "A" },
+    { "no": 10, "nim": "04401426010", "nama": "SRI SYARIA S. SAU", "kelas": "A" },
+    { "no": 11, "nim": "04401426011", "nama": "PUTRI MEYSILA MOPUTI", "kelas": "A" },
+    { "no": 12, "nim": "04401426012", "nama": "ANIK PRIWAHYUNI KADIR", "kelas": "B" },
+    { "no": 13, "nim": "04401426013", "nama": "MUTIA UMAR ISHAK", "kelas": "B" },
+    { "no": 14, "nim": "04401426014", "nama": "SHERINA CANTINUR DEDE", "kelas": "B" },
+    { "no": 15, "nim": "04401426015", "nama": "AIRIN ALFAT R. PALALU", "kelas": "A" },
+    { "no": 16, "nim": "04401426016", "nama": "NURMALA FEBRIANTI HUBU", "kelas": "B" },
+    { "no": 17, "nim": "04401426017", "nama": "DEA NURSIYA MUTIARA LATIF", "kelas": "B" },
+    { "no": 18, "nim": "04401426018", "nama": "SITI IMELIA ASONA", "kelas": "B" },
+    { "no": 19, "nim": "04401426019", "nama": "PRISTA REVALINA MURSALI", "kelas": "B" },
+    { "no": 20, "nim": "04401426020", "nama": "NINDA I. DANI", "kelas": "B" },
+    { "no": 21, "nim": "04401426021", "nama": "FITRIANY ALFIRA MUSTAFA", "kelas": "B" },
+    { "no": 22, "nim": "04401426022", "nama": "ADI SAPUTRA B TAITING", "kelas": "B" },
+    { "no": 23, "nim": "04401426023", "nama": "FIRMAN ENTE", "kelas": "A" },
+    { "no": 24, "nim": "04401426024", "nama": "ALDA SAPUTRI", "kelas": "B" },
+    { "no": 25, "nim": "04401426025", "nama": "NUR SHYFA R. SALAKEA", "kelas": "B" },
+    { "no": 26, "nim": "04401426026", "nama": "SELAWATI HARUN KARIM", "kelas": "B" },
+    { "no": 27, "nim": "1234567890", "nama": "AKUN UJI COBA", "kelas": "TEST" }
+  ]
+};
